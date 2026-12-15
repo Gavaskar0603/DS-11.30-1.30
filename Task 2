@@ -1,0 +1,25 @@
+https://www.kaggle.com/datasets/mirichoi0218/insurance?utm_source=chatgpt.com
+
+Level 1: Understand your data
+Calculate mean, median, mode and standard deviation of age, bmi and charges.
+Plot histograms for all three numerical columns.
+Identify which columns appear normally distributed.
+Plot KDE curves for BMI and charges.
+Calculate skewness and kurtosis.
+Identify whether charges are positively or negatively skewed.
+Create boxplots and identify outliers.
+Compare mean and median. Why are they different?
+
+Level 2: Understand probability distributions
+Generate 1,000 random samples from a normal distribution using NumPy.
+Plot a normal distribution curve.
+Compare the BMI distribution with a theoretical normal distribution.
+Calculate the probability that a randomly selected customer has BMI above 30.
+Generate a binomial distribution with probability of success equal to the observed smoker proportion.
+
+Compare the BMI distribution with a theoretical normal distribution.
+Calculate the probability that a randomly selected customer has BMI above 30.
+Generate a binomial distribution with probability of success equal to the observed smoker proportion.
+Calculate the probability of getting exactly 5 smokers in a sample of 10 customers.
+Generate a Poisson distribution with a chosen event rate and visualize it.
+Compare uniform and normal distributions visually.
